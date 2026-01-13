@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">karmuqbla</string>
+    <string name="title_activity_main">karmuqbla</string>
+    <string name="package_name">com.daniyal.dev.karmuqabla</string>
+    <string name="custom_url_scheme">com.daniyal.dev.karmuqabla</string>
+</resources>

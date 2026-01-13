@@ -1,0 +1,71 @@
+/* @font-face {
+	font-family: "Inter";
+	font-weight: 100 900;
+	font-display: block;
+	font-style: normal;
+	font-named-instance: "Regular";
+	src: url("/fonts/Inter-roman.var.woff2") format("woff2");
+}
+@font-face {
+	font-family: "Inter";
+	font-weight: 100 900;
+	font-display: block;
+	font-style: italic;
+	font-named-instance: "Italic";
+	src: url("/fonts/Inter-italic.var.woff2") format("woff2");
+} */
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+@import "flowbite";
+
+/* 
+#__next {
+	min-height: 100%;
+} */
+
+@layer base {
+	input[type="number"]::-webkit-inner-spin-button,
+	input[type="number"]::-webkit-outer-spin-button {
+		-webkit-appearance: none;
+		margin: 0;
+	}
+}
+.swiper-pagination .swiper-pagination-bullet {
+	width: 40px;
+	border-radius: 20px;
+}
+
+.swiper-pagination-bullet-active {
+	width: 50px !important;
+}
+.swiper-pagination {
+	position: relative !important;
+	margin-top: 50px !important;
+}
+
+.loading {
+	animation: pulse 1.5s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+	background-color: #94a3b8;
+	border-radius: 5px;
+	min-height: 20px;
+}
+
+.background-animate {
+	background-size: 400%;
+
+	-webkit-animation: bg-color-animation 3s ease infinite;
+	-moz-animation: bg-color-animation 3s ease infinite;
+	animation: bg-color-animation 3s ease infinite;
+}
+
+@keyframes bg-color-animation {
+	0%,
+	100% {
+		background-position: 0% 50%;
+	}
+	50% {
+		background-position: 100% 50%;
+	}
+}
